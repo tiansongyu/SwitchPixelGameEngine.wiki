@@ -1,17 +1,21 @@
 # Keyboard Input
 
-[You can watch out this](https://github.com/switchbrew/switch-examples/blob/f252e65ebdc85774bf294820fff147401705268a/hid/read-controls/source/main.c#L36-L66). SwitchPixelGameEngine use it with the same way. (I admit that I am lazy)
+You can use keyboard by following.
 
-**kDown kHeld kUp** is u64 type. You can use it by following.
+You can find the keyboard from [here](https://github.com/switchbrew/libnx/blob/2fdae0db524621ab6e28e9ee3c54324b6e0f2ea9/nx/include/switch/services/hid.h#L246-L295).
+
+
+**kDown kHeld kUp** is a u64 type data. 
 ``` c
     virtual bool OnUserUpdate(float fElapsedTime) override
     {
-        if (kDown != kDownOld || kHeld != kHeldOld || kUp != kUpOld)
-        {
-            if(kDown & KEY_UP) DrawString(ScreenWidth()/2,ScreenWidth()/2,,"UP KEY is down");
-            if(kHeld & KEY_UP) DrawString(ScreenWidth()/2,ScreenWidth()/3,,"UP KEY is held");
-            if(kUp& KEY_UP) DrawString(ScreenWidth()/2,ScreenWidth()/4,,"UP KEY is held");
-        }
+        if(KeyDown(KEY_UP)) 
+            DrawString(0,ScreenHeight()/2,"UP KEY is down");
+            //or do something
+        if(KeyUp(KEY_UP)) 
+            DrawString(0,ScreenHeight()/3,"UP KEY is kUp");
+        if(KeyHeld(KEY_UP)) 
+            DrawString(0,ScreenHeight()/4,"UP KEY is held");
         return true;
     }
 ```
