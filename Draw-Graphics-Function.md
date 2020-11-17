@@ -5,19 +5,7 @@
 4. [Draw Circle Function](#DrawCircleFunction)
 5. [Draw Line Function](#DrawLineFunction)
 
-### DrawRectangularFunction
-``` c 
-/** 
- * @brief Draw a Rectangular 
- * @param x1          coordinates
- * @param y1          coordinates
- * @param x2          coordinates
- * @param y2          coordinates
- * @param rgba        RGBA data color 
- * @return void
- */ 
-void Fill(int x1, int y1, int x2, int y2, const u32 rgba);
-``` 
+
 
 ### BasicDrawFunction
 ``` c 
