@@ -18,6 +18,20 @@
  */ 
 virtual void Draw(int x, int y,  u32 rgba);
 ``` 
+### DrawRectangularFunction
+``` c 
+/** 
+ * @brief Draw a Rectangular 
+ * @param x          coordinates
+ * @param y          coordinates
+ * @param w          wight of Rectangular 
+ * @param h          height of Rectangular 
+ * @param rgba        RGBA data color 
+ * @return void
+ */ 
+void DrawRect(int x, int y, int w, int h, const u32 rgba);
+void FillRect(int x, int y, int w, int h, const u32 rgba);
+``` 
 
 ### DrawTriangleFunction
 
